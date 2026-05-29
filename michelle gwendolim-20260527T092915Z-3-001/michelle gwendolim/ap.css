@@ -1,0 +1,39 @@
+.mainmenubutton{
+	background-color: #cfc4c4;
+	color: black;
+	border: none;
+	cursor: pointer;
+	padding: 20px;
+	margin-top: 20px;
+}
+.mainmenubutton:hover{
+	background-color: #918383;
+}
+.dropdown{
+	position: relative;
+	display: inline-block;
+}
+.dropdown-child{
+	display: none;
+	background-color: #4a4040;
+	min-width: 200px;
+}
+.dropdown-child a{
+	color: white;
+	padding: 20px;
+	text-decoration: none;
+	display: block;
+}
+.dropdown:hover .dropdown-child{
+	display: block;
+}
+.dropdown a:hover,.mainmenubutton:hover .dropdown-child{
+	background-color:#635959;
+}
+body{
+	background-color:#6b5251;
+}
+.o{
+	width: 100%;
+	height: 450px;
+}

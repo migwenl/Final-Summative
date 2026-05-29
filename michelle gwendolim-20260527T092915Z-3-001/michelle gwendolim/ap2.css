@@ -1,0 +1,44 @@
+.ap2{ 
+	height: 500px;
+	width: 650px;
+	filter: none;
+}
+.app{
+	height: 100px;
+	width: 150px;
+}
+.box{
+	width: 850px; 
+	height: 400px; 
+	background-color: A31A1A; 
+	margin-top: 30px;
+}
+.mainmenubutton{
+	background-color: A31A1A;
+	color: white;
+	border: none;
+	cursor: pointer;
+	padding: 20px;
+	margin-top: 20px;
+}
+.mainmenubutton:hover{
+	background-color: B52626;
+}
+.dropdown{
+	position: relative;
+	display: inline-block;
+}
+.dropdown-child{
+	display: none;
+	background-color: A31A1A;
+	min-width: 200px;
+}
+.dropdown-child a{
+	color: white;
+	padding: 20px;
+	text-decoration: none;
+	display: block;
+}
+.dropdown:hover .dropdown-child{
+	display: block;
+}

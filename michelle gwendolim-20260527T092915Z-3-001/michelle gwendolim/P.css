@@ -1,0 +1,29 @@
+.mainmenubutton{
+	background-color: A31A1A;
+	color: white;
+	border: none;
+	cursor: pointer;
+	padding: 20px;
+	margin-top: 20px;
+}
+.mainmenubutton:hover{
+	background-color: blue;
+}
+.dropdown{
+	position: relative;
+	display: inline-block;
+}
+.dropdown-child{
+	display: none;
+	background-color: A31A1A;
+	min-width: 200px;
+}
+.dropdown-child a{
+	color: blue;
+	padding: 20px;
+	text-decoration: none;
+	display: block;
+}
+.dropdown:hover .dropdown-child{
+	display: block;
+}
